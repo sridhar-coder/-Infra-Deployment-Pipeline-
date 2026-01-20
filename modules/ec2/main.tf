@@ -9,6 +9,6 @@ resource "aws_instance" "Myec2" {
 
   tags = {
     Name = "${var.Env}--ec2-${count.index}"
-    Env  = var.Env
+    env  = var.Env
   }
 }
